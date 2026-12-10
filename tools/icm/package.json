@@ -1,0 +1,12 @@
+{
+  "name": "@icm-workspace/tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node workspace-check.mjs",
+    "context": "node estimate-context.mjs",
+    "test": "node --test",
+    "packet": "node context-packet.mjs",
+    "setup": "node setup.mjs"
+  }
+}
