@@ -1,0 +1,16 @@
+{
+  "config": "04_random_forest_tuned",
+  "model": "random_forest",
+  "primary_metric": "balanced_accuracy",
+  "cv_mean_balanced_accuracy": 0.694786238398352,
+  "cv_fold_scores": [
+    0.6870337441494472,
+    0.7031031049487426,
+    0.6942218660968661
+  ],
+  "best_params": {
+    "model__min_samples_leaf": 3
+  },
+  "development_rows": 3750,
+  "development_positive_share": 0.5413333333333333
+}

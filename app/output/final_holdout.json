@@ -1,0 +1,51 @@
+{
+  "config": "02_logistic_tuned",
+  "model": "logistic",
+  "holdout_score": 0.7149541713430603,
+  "holdout_rows": 4144,
+  "holdout_positive_share": 0.5308880308880309,
+  "development_positive_share": 0.5413333333333333,
+  "predicted_class_share_development": 0.5629333333333333,
+  "predicted_class_share_holdout": 0.5610521235521235,
+  "psi": {
+    "lotarea": 0.004196584644641095,
+    "bldgarea": 0.0064769991918248344,
+    "numfloors": 0.0007196577461750645
+  },
+  "permutation_importance": [
+    {
+      "feature": "bldgarea",
+      "mean_importance": 0.08165314835986966,
+      "std_importance": 0.00801676938108814
+    },
+    {
+      "feature": "lotarea",
+      "mean_importance": 0.0445760511643269,
+      "std_importance": 0.002370554363153634
+    },
+    {
+      "feature": "bldgclass",
+      "mean_importance": 0.043043290176452385,
+      "std_importance": 0.003619438579458354
+    },
+    {
+      "feature": "zipcode",
+      "mean_importance": 0.02340358571742371,
+      "std_importance": 0.010312162015494116
+    },
+    {
+      "feature": "building_age",
+      "mean_importance": 0.011252690557632916,
+      "std_importance": 0.004432727644520618
+    },
+    {
+      "feature": "numfloors",
+      "mean_importance": 0.00500464200773935,
+      "std_importance": 0.001119908366031
+    }
+  ],
+  "holdout_scored_once": true,
+  "best_params": {
+    "model__C": 10.0
+  }
+}

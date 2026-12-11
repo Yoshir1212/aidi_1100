@@ -1,0 +1,14 @@
+{
+  "config": "00_dummy",
+  "model": "dummy",
+  "primary_metric": "balanced_accuracy",
+  "cv_mean_balanced_accuracy": 0.5,
+  "cv_fold_scores": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "best_params": {},
+  "development_rows": 3750,
+  "development_positive_share": 0.5413333333333333
+}

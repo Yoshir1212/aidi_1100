@@ -1,0 +1,14 @@
+{
+  "config": "01_logistic_baseline",
+  "model": "logistic",
+  "primary_metric": "balanced_accuracy",
+  "cv_mean_balanced_accuracy": 0.6851692031570554,
+  "cv_fold_scores": [
+    0.683707359944407,
+    0.6786912751677852,
+    0.6931089743589743
+  ],
+  "best_params": {},
+  "development_rows": 3750,
+  "development_positive_share": 0.5413333333333333
+}

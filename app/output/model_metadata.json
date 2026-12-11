@@ -1,0 +1,19 @@
+{
+  "model_version": "1.0",
+  "training_date_range": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "pluto_version": "24v2",
+  "feature_list": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "numfloors",
+    "building_age"
+  ],
+  "decision_threshold": "standard",
+  "config": "02_logistic_tuned",
+  "holdout_score": 0.7149541713430603
+}

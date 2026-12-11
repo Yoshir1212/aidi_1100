@@ -1,0 +1,16 @@
+{
+  "config": "02_logistic_tuned",
+  "model": "logistic",
+  "primary_metric": "balanced_accuracy",
+  "cv_mean_balanced_accuracy": 0.70086001352223,
+  "cv_fold_scores": [
+    0.693236863081734,
+    0.7020337045504831,
+    0.7073094729344729
+  ],
+  "best_params": {
+    "model__C": 10.0
+  },
+  "development_rows": 3750,
+  "development_positive_share": 0.5413333333333333
+}

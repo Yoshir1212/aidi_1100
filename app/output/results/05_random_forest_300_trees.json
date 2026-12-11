@@ -1,0 +1,14 @@
+{
+  "config": "05_random_forest_300_trees",
+  "model": "random_forest",
+  "primary_metric": "balanced_accuracy",
+  "cv_mean_balanced_accuracy": 0.6826044072485423,
+  "cv_fold_scores": [
+    0.6896907637909538,
+    0.6939486687808836,
+    0.6641737891737891
+  ],
+  "best_params": {},
+  "development_rows": 3750,
+  "development_positive_share": 0.5413333333333333
+}

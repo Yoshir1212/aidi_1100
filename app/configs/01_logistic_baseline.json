@@ -1,0 +1,6 @@
+{
+  "name": "01_logistic_baseline",
+  "model": "logistic",
+  "fixed_params": {},
+  "expectation": "A linear, coefficient-based model should test whether the six features add signal."
+}

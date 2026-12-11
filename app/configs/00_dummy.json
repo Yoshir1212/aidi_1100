@@ -1,0 +1,5 @@
+{
+  "name": "00_dummy",
+  "model": "dummy",
+  "expectation": "Baseline should score 0.5 balanced accuracy."
+}

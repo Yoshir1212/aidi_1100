@@ -3,3 +3,7 @@
 .env.*
 !.env.example
 .icm/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+app/output/*.csv

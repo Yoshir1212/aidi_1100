@@ -1,0 +1,10 @@
+{
+  "name": "05_random_forest_300_trees",
+  "model": "random_forest",
+  "fixed_params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "expectation": "A larger ensemble may stabilize forest predictions without changing feature or preprocessing choices."
+}

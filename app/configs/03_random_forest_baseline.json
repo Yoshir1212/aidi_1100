@@ -1,0 +1,8 @@
+{
+  "name": "03_random_forest_baseline",
+  "model": "random_forest",
+  "fixed_params": {
+    "n_estimators": 100
+  },
+  "expectation": "A nonlinear forest should test the same features without linear assumptions."
+}

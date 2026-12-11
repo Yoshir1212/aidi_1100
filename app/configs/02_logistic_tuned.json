@@ -1,0 +1,9 @@
+{
+  "name": "02_logistic_tuned",
+  "model": "logistic",
+  "fixed_params": {},
+  "param_grid": {
+    "C": [0.1, 1.0, 10.0]
+  },
+  "expectation": "Changing only the inverse regularization strength may improve the linear model."
+}

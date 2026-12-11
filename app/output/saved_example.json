@@ -1,0 +1,17 @@
+{
+  "raw_inputs": {
+    "bbl": 4158280004,
+    "address": "3-10 BEACH 39 STREET",
+    "zipcode": "11691",
+    "proposed_sale_date": "2025-12-12"
+  },
+  "features": {
+    "zipcode": "11691",
+    "bldgclass": "A2",
+    "lotarea": 7.347943823148687,
+    "bldgarea": 6.90875477931522,
+    "numfloors": 1.5,
+    "building_age": 85.0
+  },
+  "prediction": 0
+}
