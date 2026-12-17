@@ -27,8 +27,9 @@ define the eligibility and label requirements; the
 - **User and decision:** a Queens home seller or real-estate agent uses the
   result to position a listing relative to recent eligible sales in its ZIP.
   The class frames expectations; it is not a dollar valuation.
-- **Response:** class only: above median or at/below median. A single category
-  directly answers the chosen comparison; no probability will be presented.
+- **Response:** the classification is above median or at/below median. The A5
+  API also returns the class-1 probability because Assignment 5 requires it;
+  the class remains the primary result.
 - **Example request:** `247-10 143 AVENUE, Queens, NY 11422`,
   proposed sale date `2025-03-15`. This address, borough, and ZIP were read
   from the supplied PLUTO file.
@@ -133,16 +134,15 @@ define the eligibility and label requirements; the
 - **Drift and explainability:** compare selected-feature PSI and predicted-class
   share with the January–June development baseline. Once true outcomes are
   available, monitor balanced accuracy. Use permutation importance across
-  development folds for a model-agnostic global explanation; keep the API
-  class-only and do not claim per-property explanations.
+  development folds for a model-agnostic global explanation; do not claim
+  per-property explanations.
 - Python dependencies, package layout, and test commands are deferred until
   the accepted A4 implementation requires them.
 - **Review and delivery:** the student owns decisions and publication
   authorization. Durable project decisions live in this brief; chat records
-  human authority. Before publishing, verify the local remote and the course
-  repo's current branch/check settings. The current local remote points to the
-  workspace template, not the course repo; this setup does not authorize a
-  push or PR.
+  human authority. The course repository is `Yoshir1212/aidi_1100`; use the
+  assignment branch for publication rather than the workspace-template
+  `origin`. A branch push does not authorize a pull request, merge, or release.
 
 ## Acceptance and proof
 
@@ -163,14 +163,15 @@ assumed until observed and reviewed.
 
 ## Open questions
 
-- Before publication, confirm the local remote targets the course repository
-  and re-read its live branch and required-check settings.
+- Before a pull request or merge, verify the course repository's live branch
+  protection and required checks.
 
 ## Links
 
 - [Assignment 3 instructions](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment3.md)
 - [Student-facing A3 answer](../../A3.md)
 - [Public course repository, `Assign_3` branch](https://github.com/Yoshir1212/aidi_1100/tree/Assign_3)
+- [Public course repository, `Assign_5` branch](https://github.com/Yoshir1212/aidi_1100/tree/Assign_5)
 - [Assignment route](CONTEXT.md)
 - [Domain glossary](GLOSSARY.md)
 - [Harness entry](../../AGENTS.md)

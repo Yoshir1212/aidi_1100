@@ -18,7 +18,8 @@ is the authority for assignment requirements. The
 [project route](projects/queens-home-sale-classifier/CONTEXT.md) maps each
 assignment to this workspace's stages; the
 [project brief](projects/queens-home-sale-classifier/PROJECT.md) owns decisions.
-The assembled Assignment 3 submission is [A3.md](A3.md).
+The submitted assignment notes are [A3.md](A3.md), [A4.md](A4.md), and
+[A5.md](A5.md).
 
 ## Working expectations
 
@@ -34,9 +35,10 @@ catch-up when requested with `/ketchup`.
 ## Inputs and code
 
 The assignment names the 2024 and 2025 Queens sales workbooks and PLUTO 24v2.
-Local data files are present at the repository root; verify their source and
-contents before relying on them. Do not modify or commit derived data without
-an explicit need.
+The raw datasets are not committed; download the required source files using
+the links in the [project brief](projects/queens-home-sale-classifier/PROJECT.md)
+and keep them at the repository root before running the pipelines. Do not
+commit generated data.
 
 Application code belongs under [`app/`](app/README.md). A3 is documentation and
 research only. Select the needed Python packages, executable proof commands,
